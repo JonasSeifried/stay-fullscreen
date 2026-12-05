@@ -25,4 +25,4 @@ Changes to this policy are published in this repository.
 
 ## Contact
 
-Questions: open an issue at <https://github.com/JonasSeifried/stay-fullscreen/issues> or email me@jonasseifried.com.
+Questions: open an issue at <https://github.com/JonasSeifried/stay-fullscreen/issues> or email contact@jonasseifried.com.
