@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 14px system-ui, sans-serif; margin: 0; padding: 16px 20px; min-width: 380px; max-width: 520px; color: #222; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #292a2d; }
+      .hint { color: #aaa !important; }
+      .setup { background: #35363a !important; border-color: #4a4b4f !important; }
+      code { background: #202124 !important; }
+    }
+    label { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; cursor: pointer; }
+    input { margin-top: 3px; accent-color: #7c3aed; }
+    .hint { display: block; color: #666; font-size: 12.5px; margin-top: 2px; }
+    #saved { color: #2a9d55; font-size: 12.5px; height: 1em; margin-top: 6px; }
+    .setup { margin-top: 14px; padding: 10px 12px; border: 1px solid #ddd; border-radius: 8px; background: #fafafa; font-size: 12.5px; line-height: 1.45; }
+    .setup strong { display: block; font-size: 13px; margin-bottom: 4px; }
+    .setup p { margin: 4px 0; }
+    a { color: inherit; }
+    code { background: #eee; padding: 1px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <label><input type="checkbox" id="enabled"><span data-i18n="optEnabled"></span></label>
+  <label><input type="checkbox" id="focusTarget"><span><span data-i18n="optFocusTarget"></span><span class="hint" data-i18n="optFocusTargetHint"></span></span></label>
+  <label><input type="checkbox" id="onlyExternal"><span><span data-i18n="optOnlyExternal"></span><span class="hint" data-i18n="optOnlyExternalHint"></span></span></label>
+  <label><input type="checkbox" id="maximizedCounts"><span><span data-i18n="optMaximized"></span><span class="hint" data-i18n="optMaximizedHint"></span></span></label>
+  <div id="saved"></div>
+
+  <div class="setup">
+    <strong data-i18n="setupTitle"></strong>
+    <p data-i18n="setupWhy"></p>
+    <p><span data-i18n="setupHow"></span> <code>setup\enable-background-links.cmd</code> (<a href="https://github.com/JonasSeifried/stay-fullscreen#one-time-windows-setup" target="_blank" rel="noopener" data-i18n="setupLink"></a>)</p>
+    <p data-i18n="setupNote"></p>
+  </div>
+
+  <script src="defaults.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

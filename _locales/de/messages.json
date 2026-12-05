@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Stay Fullscreen" },
+  "extDescription": { "message": "Schaust du im Vollbild? Links aus anderen Programmen öffnen sich in deinem anderen Fenster, statt das Video zu unterbrechen." },
+  "actionTitleOn": { "message": "Stay Fullscreen: an (klicken zum Ausschalten)" },
+  "actionTitleOff": { "message": "Stay Fullscreen: aus (klicken zum Einschalten)" },
+  "badgeOff": { "message": "AUS" },
+  "optEnabled": { "message": "Aktiviert" },
+  "optFocusTarget": { "message": "Anderes Fenster nach vorne holen" },
+  "optFocusTargetHint": { "message": "Nur wenn es auf einem anderen Bildschirm ist, damit es nie das Video verdeckt. Aus: Der Link öffnet sich still im anderen Fenster." },
+  "optOnlyExternal": { "message": "Nur Links aus anderen Programmen umleiten" },
+  "optOnlyExternalHint": { "message": "Links, die du im Vollbild-Fenster selbst öffnest (z. B. Mittelklick), bleiben dann dort." },
+  "optMaximized": { "message": "Maximierte Fenster wie Vollbild behandeln" },
+  "optMaximizedHint": { "message": "Praktisch, wenn du Videos im maximierten Fenster statt im echten Vollbild schaust." },
+  "saved": { "message": "Gespeichert ✓" },
+  "setupTitle": { "message": "Einmalige Einrichtung für Video-Vollbild (Windows)" },
+  "setupWhy": { "message": "Ohne sie wechselt der Browser beim Eintreffen eines Links sofort den Tab, und das beendet das Video-Vollbild, bevor eine Erweiterung reagieren kann. Geschützt ist dann nur F11-Vollbild." },
+  "setupHow": { "message": "Lade die Setup-Skripte von der Projektseite herunter und führe einmal aus:" },
+  "setupLink": { "message": "Projektseite" },
+  "setupNote": { "message": "Das ergänzt --open-in-background im Link-Handler des Browsers für deinen Windows-Benutzer (keine Adminrechte, Chrome/Brave/Edge ab 157). Dein Browser muss der Standardbrowser sein. disable-background-links.cmd macht es rückgängig." }
+}

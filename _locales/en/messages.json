@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Stay Fullscreen" },
+  "extDescription": { "message": "Watching something fullscreen? Links from other apps open in your other window instead of interrupting it." },
+  "actionTitleOn": { "message": "Stay Fullscreen: on (click to turn off)" },
+  "actionTitleOff": { "message": "Stay Fullscreen: off (click to turn on)" },
+  "badgeOff": { "message": "OFF" },
+  "optEnabled": { "message": "Enabled" },
+  "optFocusTarget": { "message": "Bring the other window to the front" },
+  "optFocusTargetHint": { "message": "Only when it's on another screen, so it never covers the video. Off: the link opens quietly in the other window." },
+  "optOnlyExternal": { "message": "Only redirect links from other apps" },
+  "optOnlyExternalHint": { "message": "Links you open inside the fullscreen window yourself (e.g. middle-click) stay there." },
+  "optMaximized": { "message": "Treat maximized windows like fullscreen" },
+  "optMaximizedHint": { "message": "Useful if you watch videos in a maximized window rather than true fullscreen." },
+  "saved": { "message": "Saved ✓" },
+  "setupTitle": { "message": "One-time setup for video fullscreen (Windows)" },
+  "setupWhy": { "message": "Without it, the browser switches tabs the moment a link arrives, and that ends video fullscreen before any extension can react. Only F11 fullscreen is protected then." },
+  "setupHow": { "message": "Download the setup scripts from the project page and run this once:" },
+  "setupLink": { "message": "project page" },
+  "setupNote": { "message": "It adds --open-in-background to the browser's link handler for your Windows user (no admin rights, Chrome/Brave/Edge 157 or newer). Your browser must be the default browser. disable-background-links.cmd undoes it." }
+}

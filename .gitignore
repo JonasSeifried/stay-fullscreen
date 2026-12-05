@@ -1,0 +1,14 @@
+# Build output (scripts/pack.ps1)
+dist/
+
+# Packed extensions and signing keys
+*.zip
+*.crx
+*.pem
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
