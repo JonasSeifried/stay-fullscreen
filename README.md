@@ -25,7 +25,7 @@ Without the setup, the extension still protects **F11 fullscreen**, but not vide
 
 ## Install
 
-**Chrome Web Store:** coming soon.
+**Chrome Web Store:** coming soon. Then download [`stay-fullscreen-setup.zip`](https://github.com/JonasSeifried/stay-fullscreen/releases/latest/download/stay-fullscreen-setup.zip) for the one-time Windows setup below.
 
 **From source (unpacked):**
 
@@ -35,7 +35,7 @@ Without the setup, the extension still protects **F11 fullscreen**, but not vide
 
 ## One-time Windows setup
 
-Double-click [`setup/enable-background-links.cmd`](setup/enable-background-links.cmd) once. That's it: no admin rights, no browser restart.
+Double-click [`setup/enable-background-links.cmd`](setup/enable-background-links.cmd) once (also in [`stay-fullscreen-setup.zip`](https://github.com/JonasSeifried/stay-fullscreen/releases/latest/download/stay-fullscreen-setup.zip)). That's it: no admin rights, no browser restart. Windows may ask you to confirm running a downloaded file.
 
 **What it changes.** When another app opens a link, Windows runs your default browser's link handler, a command stored in the registry. The script adds Chromium's `--open-in-background` switch to that command, for example for Brave:
 
@@ -61,10 +61,11 @@ powershell -ExecutionPolicy Bypass -File setup\background-links.ps1 -DryRun
 
 ## Try it
 
-1. Open two browser windows, ideally on two screens.
-2. In PowerShell, run: `Start-Sleep 15; Start-Process 'https://example.com'`
-3. Within 15 seconds, start a video in one window, make it fullscreen, then click back into the PowerShell window (a real link from another app also arrives while the browser doesn't have focus).
-4. The video stays fullscreen and `example.com` opens in the other window.
+1. Open two browser windows, ideally one on each screen.
+2. Start a video in window 1 and make it fullscreen.
+3. Click a link in another app, for example in Discord.
+
+The video stays fullscreen, and the link opens in window 2, even though window 1 was the last one you used.
 
 ## Options
 
@@ -111,7 +112,7 @@ Permissions: `tabs` (see where new tabs open and move them), `storage` (save you
 
 Bug reports and pull requests are welcome. Please describe your browser and version, Windows version, how your windows and screens are set up, and which app the link came from.
 
-To build the zip for the Chrome Web Store (extension files only, without `setup/` and docs):
+To build the release zips (the extension for the Chrome Web Store, without `setup/` and docs, and the setup scripts on their own):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\pack.ps1
