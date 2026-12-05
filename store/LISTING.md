@@ -45,6 +45,35 @@ PRIVACY
 No data collection, no network requests, no tracking. Open source under the MIT license.
 ```
 
+## Description (German)
+
+```text
+Du schaust ein Video im Vollbild auf einem Bildschirm und chattest auf dem anderen? Normalerweise öffnet ein Klick auf einen Link in Discord, Slack oder deinem Mailprogramm einen neuen Tab in dem Fenster, in dem das Video läuft, und das Video verlässt den Vollbildmodus.
+
+Stay Fullscreen schickt diese Links stattdessen in dein anderes Browserfenster. Das Video läuft im Vollbild weiter, und der Link erscheint dort, wo du ihn auch lesen kannst.
+
+SO FUNKTIONIERT ES
+• Links aus anderen Programmen werden in dein zuletzt benutztes anderes Browserfenster verschoben und dort angezeigt.
+• Dieses Fenster kommt nur nach vorne, wenn es auf einem anderen Bildschirm ist, damit es nie das Video verdeckt.
+• Läuft nichts im Vollbild, öffnen sich Links wie gewohnt.
+
+EINMALIGE EINRICHTUNG UNTER WINDOWS (für Video-Vollbild)
+Browser beenden das Video-Vollbild, sobald ein Link aus einem anderen Programm ankommt, noch bevor eine Erweiterung reagieren kann. Ein kleines, optionales Setup-Skript behebt das: Es ergänzt den Chromium-Schalter --open-in-background im Link-Handler deines Browsers, nur für deinen Windows-Benutzer. Keine Adminrechte, jederzeit rückgängig zu machen. Download und Details: https://github.com/JonasSeifried/stay-fullscreen
+Ohne die Einrichtung bleibt F11-Vollbild trotzdem geschützt.
+
+OPTIONEN
+• Anderes Fenster nach vorne holen (nur wenn es auf einem anderen Bildschirm ist)
+• Nur Links aus anderen Programmen umleiten
+• Maximierte Fenster wie Vollbild behandeln
+Ein Klick auf das Symbol in der Symbolleiste schaltet die Erweiterung an oder aus.
+
+VORAUSSETZUNGEN
+Chrome, Brave oder Edge ab Version 157 unter Windows 10 oder 11, als Standardbrowser eingestellt. Am besten mit zwei Browserfenstern auf zwei Bildschirmen.
+
+DATENSCHUTZ
+Keine Datenerfassung, keine Netzwerkanfragen, kein Tracking. Open Source unter der MIT-Lizenz.
+```
+
 ## Privacy practices tab
 
 **Single purpose**
