@@ -1,5 +1,7 @@
 # <img src="assets/icon.svg" width="40" height="40" alt="" align="top"> Stay Fullscreen
 
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/icgehiojbpomjfcdhpclpmhhkmbcjaip?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/stay-fullscreen/icgehiojbpomjfcdhpclpmhhkmbcjaip)
+
 A browser extension for Chrome, Brave and Edge (Manifest V3). While a video plays in fullscreen in one browser window, links you click in other apps (Discord, Slack, Outlook, ...) open in your **other** browser window instead of kicking the video out of fullscreen.
 
 ![Demo: a link clicked in a chat app opens in the other browser window while the video stays fullscreen](docs/demo.gif)
@@ -25,7 +27,7 @@ Without the setup, the extension still protects **F11 fullscreen**, but not vide
 
 ## Install
 
-**Chrome Web Store:** coming soon. Then download [`stay-fullscreen-setup.zip`](https://github.com/JonasSeifried/stay-fullscreen/releases/latest/download/stay-fullscreen-setup.zip) for the one-time Windows setup below.
+**Chrome Web Store:** [install Stay Fullscreen](https://chromewebstore.google.com/detail/stay-fullscreen/icgehiojbpomjfcdhpclpmhhkmbcjaip) (works in Chrome, Brave and Edge). Then download [`stay-fullscreen-setup.zip`](https://github.com/JonasSeifried/stay-fullscreen/releases/latest/download/stay-fullscreen-setup.zip) for the one-time Windows setup below.
 
 **From source (unpacked):**
 
