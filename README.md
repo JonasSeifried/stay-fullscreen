@@ -2,7 +2,7 @@
 
 A browser extension for Chrome, Brave and Edge (Manifest V3). While a video plays in fullscreen in one browser window, links you click in other apps (Discord, Slack, Outlook, ...) open in your **other** browser window instead of kicking the video out of fullscreen.
 
-<!-- Demo GIF goes here, e.g. ![Demo](docs/demo.gif) -->
+![Demo: a link clicked in a chat app opens in the other browser window while the video stays fullscreen](docs/demo.gif)
 
 ## The problem
 
